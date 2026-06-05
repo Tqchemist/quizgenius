@@ -1,0 +1,6 @@
+{
+  "name": "QuizGenius",
+  "description": "AI-powered MCQ and True/False generator from uploaded documents with glassmorphic UI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
